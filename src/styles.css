@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #08090b;
+  --color-surface: #101217;
+  --color-elevated: #161b22;
+  --color-panel: #1b212b;
+  --color-fg: #e8eaee;
+  --color-muted: #8b929c;
+  --color-subtle: #6a727c;
+  --color-accent: #2f9e8f;
+  --color-accent-fg: #061310;
+  --color-bull: #3dba8a;
+  --color-bear: #d15b5b;
+  --color-warn: #c4a574;
+  --color-border: #1c222c;
+  --color-border-strong: #2a3340;
+  --color-tick: #9aa3ad;
+  --color-background: #08090b;
+  --color-foreground: #e8eaee;
+  --color-card: #101217;
+  --color-card-foreground: #e8eaee;
+  --color-primary: #2f9e8f;
+  --color-primary-foreground: #061310;
+  --color-secondary: #161b22;
+  --color-secondary-foreground: #e8eaee;
+  --color-destructive: #d15b5b;
+  --color-ring: #2f9e8f;
+  --color-input: #1c222c;
+  --color-popover: #101217;
+  --color-popover-foreground: #e8eaee;
+  --color-muted-foreground: #8b929c;
+  --color-accent-foreground: #061310;
+
+  --font-sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --font-display: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius: 10px;
+
+  --text-micro: 0.625rem;
+  --text-2xs: 0.6875rem;
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+
+  --shadow-border: 0 0 0 1px rgba(255, 255, 255, 0.07);
+  --shadow-border-hover: 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-accent) 35%, transparent);
+    color: var(--color-fg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.ticker-change-up {
+  color: var(--color-bull);
+}
+
+.ticker-change-down {
+  color: var(--color-bear);
+}

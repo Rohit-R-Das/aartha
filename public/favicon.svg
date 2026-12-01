@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#08090B"/>
+  <rect x="0.5" y="0.5" width="31" height="31" rx="5.5" fill="none" stroke="#1C222C"/>
+  <!-- wick -->
+  <rect x="14.5" y="3" width="3" height="5" fill="#2F9E8F"/>
+  <!-- left candlestick-leg of A -->
+  <polygon fill="#2F9E8F" points="15.1,7.5 11.6,7.5 6.0,26 10.6,26"/>
+  <!-- right candlestick-leg of A -->
+  <polygon fill="#2F9E8F" points="16.9,7.5 20.4,7.5 26.0,26 21.4,26"/>
+  <!-- apex cap joining the legs -->
+  <rect x="11.6" y="7.5" width="8.8" height="3.2" fill="#2F9E8F"/>
+  <!-- A crossbar / candle body -->
+  <rect x="10.6" y="17.8" width="10.8" height="3.2" fill="#2F9E8F"/>
+</svg>
